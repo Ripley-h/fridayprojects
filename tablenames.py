@@ -45,6 +45,8 @@ def inspect_database(db_file):
             print("\n--- Connection closed ---")
 
 # --- Main execution ---
+# --- Main execution ---
 if __name__ == "__main__":
+    # Now it will look for the file in the same folder as the script.
     database_file = "feedback.db"
     inspect_database(database_file)
